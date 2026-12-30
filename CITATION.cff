@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use GRPO-VerifyLab in your post-training RL or developmental ML research, please cite it as below."
+title: "GRPO-VerifyLab: Zero-Dependency Post-Training RLVR, Dr. GRPO, Async Staleness & Measured Critical Periods Research Sandbox"
+version: "1.0.0"
+date-released: "2026-12-30"
+license: "MIT"
+repository-code: "https://github.com/Bilwasiva/grpo-verifylab"
+url: "https://bilwasiva.github.io/projects/#spec=grpo-verifylab-oss"
+authors:
+  - family-names: "Basu Mallick"
+    given-names: "Bilwasiva"
+    affiliation: "The Ohio State University & Independent AI Systems Research"
+    email: "basumallick.2@osu.edu"
